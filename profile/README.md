@@ -1,4 +1,4 @@
-# ClunkyLab
+# Clunky Lab
 
 We’re an independent software studio building Mac apps that give you control over what you create and what you share.
 
@@ -43,4 +43,4 @@ Describe the moment you want or let CurtainCut find candidates in the transcript
 
 **Files** · Import MP4, MOV or MKV. Export MP4, ProRes, GIF or WebM. Recording, transcription and Shorts processing run locally. The higher-quality Shorts model requires a separate download.
 
-[Coming soon · $29 once](https://clunkylab.com/curtaincut.html#buy) · Apple silicon · macOS 26
+[Version 1.0 · $29 once](https://clunkylab.com/curtaincut.html#buy) · Apple silicon · macOS 26
